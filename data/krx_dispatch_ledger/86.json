@@ -11,5 +11,18 @@
     "reason": "market_time_refresh",
     "savedAtKST": "2026-11-09T09:01:53+09:00",
     "savedAtMs": 1794182513045
+  },
+  {
+    "requestId": "krx-auto-recovery:2026-11-30:close:1",
+    "requestIdHash": "865af0559c910b57a30fc790a24beb9c",
+    "hash": "3d5d63b56b17492d93026446a5b93c7f66f3f1be49b67fcc80bf6e4ef4622eff",
+    "branch": "main",
+    "date": "",
+    "workflowRunId": "46367554433",
+    "runUrl": "https://api.github.com/repos/tkfkd3226-cell/investment-dashboard/actions/runs/46367554433",
+    "htmlUrl": "https://github.com/tkfkd3226-cell/investment-dashboard/actions/runs/46367554433",
+    "reason": "finalize_intraday_after_close",
+    "savedAtKST": "2026-11-30T15:36:36+09:00",
+    "savedAtMs": 1796020596857
   }
 ]
