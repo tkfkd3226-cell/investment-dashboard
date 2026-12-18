@@ -11,5 +11,18 @@
     "reason": "finalize_intraday_after_close",
     "savedAtKST": "2026-11-27T15:31:17+09:00",
     "savedAtMs": 1795761077059
+  },
+  {
+    "requestId": "krx-auto-recovery:2026-12-18:morning:2",
+    "requestIdHash": "b8321ee2925d82c3f8a50fb8d69826b3",
+    "hash": "3d5d63b56b17492d93026446a5b93c7f66f3f1be49b67fcc80bf6e4ef4622eff",
+    "branch": "main",
+    "date": "",
+    "workflowRunId": "",
+    "runUrl": "",
+    "htmlUrl": "",
+    "reason": "dispatch_uncertain_terminal",
+    "savedAtKST": "2026-12-18T09:20:13+09:00",
+    "savedAtMs": 1797553213758
   }
 ]
