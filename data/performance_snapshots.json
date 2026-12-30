@@ -4390,25 +4390,26 @@
   "2026-12-30": {
     "display": true,
     "source": "calculated-current-portfolio",
-    "marketStatus": "intraday",
-    "priceBasis": "intraday",
+    "marketStatus": "close",
+    "priceBasis": "regular_close",
     "requestedDate": "2026-12-30",
     "actualMarketDate": "2026-12-30",
-    "updatedAtKST": "2026-12-30T09:03:20+09:00",
-    "rawHoldingProfit": -4666637,
-    "cumulativeReturn": -20.293070031974832,
-    "dailyProfit": -424405,
+    "updatedAtKST": "2026-12-30T15:32:46+09:00",
+    "rawHoldingProfit": -4647222,
+    "cumulativeReturn": -20.20864307640259,
+    "dailyProfit": -404990,
     "symbols": {
-      "삼성전자": -625550,
-      "SK하이닉스": -474000,
-      "현대차": -927000,
-      "KODEX200": -956080,
-      "KODEX AI반도체": -1679105
+      "삼성전자": -633550,
+      "SK하이닉스": -466000,
+      "현대차": -915000,
+      "KODEX200": -948080,
+      "KODEX AI반도체": -1680070
     },
     "allocation": {
-      "ETF": 13062345,
-      "개별주식": 5267000,
+      "ETF": 13069760,
+      "개별주식": 5279000,
       "현금": 3790
-    }
+    },
+    "kospi": 5178.19
   }
 }
